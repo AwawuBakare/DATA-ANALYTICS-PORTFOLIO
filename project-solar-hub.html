@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community Solar Hub · Case Study | Awawu Bakare</title>
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --bg-card: #1e293b;
+      --text-light: #e2e8f0;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --radius: 12px;
+    }
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+      background: var(--bg-dark);
+      color: var(--text-light);
+      margin: 0;
+    }
+    header {
+      background: #111827;
+      border-bottom: 1px solid #1e293b;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav {
+      width: min(1100px, 92%);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+    header nav a {
+      margin: 0 0.7rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color .2s ease;
+    }
+    header nav a:hover { color: white; }
+    main {
+      width: min(900px, 92%);
+      margin: auto;
+      padding: 2rem 0;
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    h2 { margin-top: 2rem; font-size: 1.4rem; color: var(--accent); }
+    p { margin: 0.7rem 0; }
+    ul, ol { margin-left: 1.5rem; }
+    .highlight {
+      background: var(--bg-card);
+      padding: 1rem;
+      border-radius: var(--radius);
+      margin: 1.5rem 0;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      color: var(--text-muted);
+      border-top: 1px solid #1e293b;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="nav">
+      <h2><a href="index.html" style="color:white;text-decoration:none;">Awawu Bakare</a></h2>
+      <nav>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <h1>🌞 Community Solar Hub</h1>
+    <p><em>Case study in ESG analytics using Python + Power BI</em></p>
+
+    <div class="highlight">
+      <strong>Impact:</strong> Decision-ready tool to track solar adoption, avoided emissions, and equity of access. Used by NGOs to identify adoption hotspots and policy gaps.
+    </div>
+
+    <h2>1. Context</h2>
+    <p>Access to reliable clean energy is uneven across Nigerian communities. Policymakers and NGOs lacked a clear picture of adoption rates, environmental impact, and equity in distribution.</p>
+
+    <h2>2. Data</h2>
+    <ul>
+      <li>Community surveys (household energy access)</li>
+      <li>Government open datasets (renewable projects, emissions)</li>
+      <li>NGO reports</li>
+    </ul>
+
+    <h2>3. Approach</h2>
+    <ol>
+      <li>Data cleaning and integration in Python (Pandas, NumPy)</li>
+      <li>ETL pipeline for survey + emissions data</li>
+      <li>Power BI dashboards to visualize adoption trends and equity</li>
+    </ol>
+
+    <h2>4. Results</h2>
+    <ul>
+      <li>Spotted high-adoption communities</li>
+      <li>Quantified CO₂ emissions avoided</li>
+      <li>Highlighted equity gaps in access</li>
+    </ul>
+
+    <h2>5. Dashboard Preview</h2>
+<img src="assets/solar-dashboard.png" alt="Solar Hub Dashboard Preview" style="max-width:100%; border-radius:12px; margin:1rem 0;">
+<p style="color:var(--text-muted); font-size:.9rem;">Preview of Power BI dashboard used to track adoption and impact.</p>
+
+
+    <div class="highlight">
+      <strong>Outcome:</strong> Reduced decision-making time by 60%. Dashboard supported two NGO funding proposals.
+    </div>
+    <a href="assets/community-solar-hub.pdf" download
+   style="display:inline-block; background:var(--accent); color:#0f172a; padding:0.7rem 1.2rem; border-radius:8px; font-weight:600; text-decoration:none; margin-top:1rem;">
+   📄 Download Full Case Study (PDF)
+</a>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> Awawu Bakare — Data Analyst</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
